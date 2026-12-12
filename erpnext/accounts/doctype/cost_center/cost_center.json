@@ -124,7 +124,7 @@
  "idx": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2023-07-14 15:35:13.826923",
+ "modified": "2026-10-26 19:29:31.660006",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Cost Center",
@@ -168,5 +168,6 @@
  "show_name_in_global_search": 1,
  "sort_field": "modified",
  "sort_order": "ASC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

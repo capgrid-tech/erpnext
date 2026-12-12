@@ -531,7 +531,7 @@
  "idx": 5,
  "image_field": "image",
  "links": [],
- "modified": "2025-04-15 13:38:20.396533",
+ "modified": "2026-10-26 19:29:04.698978",
  "modified_by": "Administrator",
  "module": "CRM",
  "name": "Lead",
@@ -602,5 +602,6 @@
  "sort_order": "DESC",
  "states": [],
  "subject_field": "title",
- "title_field": "title"
+ "title_field": "title",
+ "track_changes": 1
 }

@@ -377,6 +377,7 @@
    "read_only": 1
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "contact_person",
    "fieldtype": "Link",
    "hide_days": 1,
@@ -386,6 +387,7 @@
    "print_hide": 1
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "contact_display",
    "fieldtype": "Small Text",
    "hide_days": 1,
@@ -403,6 +405,7 @@
    "read_only": 1
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "contact_email",
    "fieldtype": "Data",
    "hidden": 1,
@@ -1669,7 +1672,7 @@
  "idx": 105,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-06-17 16:18:30.569945",
+ "modified": "2026-11-06 11:50:01.186496",
  "modified_by": "Administrator",
  "module": "Selling",
  "name": "Sales Order",

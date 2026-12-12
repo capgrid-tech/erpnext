@@ -233,7 +233,7 @@
  "is_tree": 1,
  "links": [],
  "max_attachments": 3,
- "modified": "2023-01-05 12:21:30.458628",
+ "modified": "2026-10-26 19:29:17.522951",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Item Group",
@@ -305,5 +305,6 @@
  "show_name_in_global_search": 1,
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

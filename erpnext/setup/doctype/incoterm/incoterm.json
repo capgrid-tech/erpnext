@@ -87,7 +87,7 @@
    "link_fieldname": "incoterm"
   }
  ],
- "modified": "2022-11-17 22:35:52.084553",
+ "modified": "2026-10-26 19:29:15.853911",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Incoterm",
@@ -164,5 +164,6 @@
  "sort_order": "ASC",
  "states": [],
  "title_field": "title",
+ "track_changes": 1,
  "translated_doctype": 1
 }

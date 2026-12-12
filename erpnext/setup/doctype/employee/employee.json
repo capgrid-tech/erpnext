@@ -809,7 +809,7 @@
  "idx": 24,
  "image_field": "image",
  "links": [],
- "modified": "2026-05-20 14:50:19.558936",
+ "modified": "2026-10-26 19:28:58.282168",
  "modified_by": "Administrator",
  "module": "Setup",
  "name": "Employee",
@@ -857,5 +857,6 @@
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": [],
- "title_field": "employee_name"
+ "title_field": "employee_name",
+ "track_changes": 1
 }

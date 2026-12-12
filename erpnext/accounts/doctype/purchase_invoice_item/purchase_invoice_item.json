@@ -887,7 +887,7 @@
  "idx": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-01-02 18:16:59.923793",
+ "modified": "2026-10-26 19:29:01.460978",
  "modified_by": "Administrator",
  "module": "Accounts",
  "name": "Purchase Invoice Item",
@@ -896,5 +896,6 @@
  "permissions": [],
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

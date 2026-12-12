@@ -216,7 +216,7 @@
  "idx": 1,
  "istable": 1,
  "links": [],
- "modified": "2022-11-25 14:15:40.061514",
+ "modified": "2026-10-26 19:30:12.002938",
  "modified_by": "Administrator",
  "module": "Manufacturing",
  "name": "Production Plan Item",
@@ -225,5 +225,6 @@
  "permissions": [],
  "sort_field": "modified",
  "sort_order": "ASC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

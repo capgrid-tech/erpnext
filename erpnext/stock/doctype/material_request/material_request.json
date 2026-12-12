@@ -357,7 +357,7 @@
  "idx": 70,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-11 17:38:19.171509",
+ "modified": "2026-10-26 19:29:00.360113",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Material Request",
@@ -430,5 +430,6 @@
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": [],
- "title_field": "title"
+ "title_field": "title",
+ "track_changes": 1
 }
